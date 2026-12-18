@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-17",
-  "dividendSourceAsOf": "2026-12-11",
-  "windowStart": "2025-12-17",
+  "asOf": "2026-12-18",
+  "dividendSourceAsOf": "2026-12-16",
+  "windowStart": "2025-12-18",
   "method": "Trimestres individuales; comparación interanual con el mismo trimestre 335–395 días antes. La racha se interrumpe ante ausencia de un trimestre, dato faltante o BPA no creciente.",
   "companies": [
     {
@@ -56,6 +56,15 @@
       "source": "Alpha Vantage",
       "metric": "BPA comunicado",
       "periods": [
+        {
+          "periodStart": null,
+          "periodEnd": "2026-11-30",
+          "eps": 4.06,
+          "unit": null,
+          "reportedAt": "2026-12-17",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
         {
           "periodStart": null,
           "periodEnd": "2026-08-31",
@@ -154,15 +163,6 @@
           "reportedAt": "2024-03-21",
           "form": "Earnings",
           "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2023-11-30",
-          "eps": 3.27,
-          "unit": null,
-          "reportedAt": "2023-12-19",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
         }
       ],
       "availableReports": 12,
@@ -170,12 +170,12 @@
       "streakYoY": {
         "count": 8,
         "comparisons": 8,
-        "latest": "2026-08-31"
+        "latest": "2026-11-30"
       },
       "streakQoQ": {
-        "count": 0,
-        "comparisons": 1,
-        "latest": "2026-08-31"
+        "count": 1,
+        "comparisons": 2,
+        "latest": "2026-11-30"
       },
       "status": "available"
     },
@@ -2432,8 +2432,8 @@
     {
       "ticker": "KO.US",
       "company": "The Coca-Cola Company",
-      "lastDividendDate": "2026-10-01",
-      "cashLast12MonthsEUR": 4.25,
+      "lastDividendDate": "2026-12-15",
+      "cashLast12MonthsEUR": 5.76,
       "source": "Alpha Vantage",
       "metric": "BPA comunicado",
       "periods": [
@@ -2760,8 +2760,8 @@
     {
       "ticker": "MAIN.US",
       "company": "Main Street Capital",
-      "lastDividendDate": "2026-11-13",
-      "cashLast12MonthsEUR": 22.36,
+      "lastDividendDate": "2026-12-16",
+      "cashLast12MonthsEUR": 24.65,
       "source": "Alpha Vantage",
       "metric": "BPA comunicado",
       "periods": [
@@ -2935,8 +2935,8 @@
     {
       "ticker": "MCD.US",
       "company": "McDonald’s",
-      "lastDividendDate": "2026-09-16",
-      "cashLast12MonthsEUR": 5.72,
+      "lastDividendDate": "2026-12-15",
+      "cashLast12MonthsEUR": 12.42,
       "source": "Alpha Vantage",
       "metric": "BPA comunicado",
       "periods": [
@@ -3896,8 +3896,8 @@
     {
       "ticker": "O.US",
       "company": "Realty Income",
-      "lastDividendDate": "2026-11-13",
-      "cashLast12MonthsEUR": 20.07,
+      "lastDividendDate": "2026-12-15",
+      "cashLast12MonthsEUR": 23.09,
       "source": "Alpha Vantage",
       "metric": "BPA comunicado",
       "periods": [
@@ -5578,8 +5578,8 @@
     {
       "ticker": "UNH.US",
       "company": "UnitedHealth Group",
-      "lastDividendDate": "2026-09-22",
-      "cashLast12MonthsEUR": 11.47,
+      "lastDividendDate": "2026-12-15",
+      "cashLast12MonthsEUR": 15.63,
       "source": "Alpha Vantage",
       "metric": "BPA comunicado",
       "periods": [
@@ -6234,7 +6234,7 @@
       "ticker": "VIS.ES",
       "company": "Viscofan",
       "lastDividendDate": "2026-06-29",
-      "cashLast12MonthsEUR": 15.95,
+      "cashLast12MonthsEUR": 8.75,
       "source": null,
       "metric": null,
       "periods": [],
@@ -6408,8 +6408,8 @@
     {
       "ticker": "WEN.US",
       "company": "The Wendy’s Company",
-      "lastDividendDate": "2026-09-15",
-      "cashLast12MonthsEUR": 9.25,
+      "lastDividendDate": "2026-12-15",
+      "cashLast12MonthsEUR": 11.67,
       "source": "Alpha Vantage",
       "metric": "BPA comunicado",
       "periods": [
@@ -6822,8 +6822,698 @@
     }
   ],
   "alphaCache": {
+    "MAIN.US": {
+      "checkedAt": "2026-12-16",
+      "periods": [
+        {
+          "periodStart": null,
+          "periodEnd": "2026-09-30",
+          "eps": 0.89,
+          "unit": null,
+          "reportedAt": "2026-11-05",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2026-06-30",
+          "eps": 0.97,
+          "unit": null,
+          "reportedAt": "2026-08-06",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2026-03-31",
+          "eps": 0.93,
+          "unit": null,
+          "reportedAt": "2026-05-07",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-12-31",
+          "eps": 1.09,
+          "unit": null,
+          "reportedAt": "2026-02-26",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-09-30",
+          "eps": 0.97,
+          "unit": null,
+          "reportedAt": "2025-11-06",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-06-30",
+          "eps": 0.99,
+          "unit": null,
+          "reportedAt": "2025-08-07",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-03-31",
+          "eps": 1.01,
+          "unit": null,
+          "reportedAt": "2025-05-08",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-12-31",
+          "eps": 1.02,
+          "unit": null,
+          "reportedAt": "2025-02-27",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-09-30",
+          "eps": 1.0,
+          "unit": null,
+          "reportedAt": "2024-11-08",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-06-30",
+          "eps": 1.01,
+          "unit": null,
+          "reportedAt": "2024-08-08",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-03-31",
+          "eps": 1.05,
+          "unit": null,
+          "reportedAt": "2024-05-09",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2023-12-31",
+          "eps": 1.07,
+          "unit": null,
+          "reportedAt": "2024-02-22",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        }
+      ],
+      "error": null,
+      "symbol": "MAIN"
+    },
+    "O.US": {
+      "checkedAt": "2026-12-16",
+      "periods": [
+        {
+          "periodStart": null,
+          "periodEnd": "2026-09-30",
+          "eps": 1.12,
+          "unit": null,
+          "reportedAt": "2026-11-02",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2026-06-30",
+          "eps": 1.09,
+          "unit": null,
+          "reportedAt": "2026-08-05",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2026-03-31",
+          "eps": 0.34,
+          "unit": null,
+          "reportedAt": "2026-05-06",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-12-31",
+          "eps": 0.3309,
+          "unit": null,
+          "reportedAt": "2026-02-24",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-09-30",
+          "eps": 0.36,
+          "unit": null,
+          "reportedAt": "2025-11-03",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-06-30",
+          "eps": 0.22,
+          "unit": null,
+          "reportedAt": "2025-08-04",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-03-31",
+          "eps": 0.28,
+          "unit": null,
+          "reportedAt": "2025-05-05",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-12-31",
+          "eps": 0.2174,
+          "unit": null,
+          "reportedAt": "2025-02-24",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-09-30",
+          "eps": 0.31,
+          "unit": null,
+          "reportedAt": "2024-11-04",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-06-30",
+          "eps": 0.3,
+          "unit": null,
+          "reportedAt": "2024-08-05",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-03-31",
+          "eps": 0.26,
+          "unit": null,
+          "reportedAt": "2024-05-06",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2023-12-31",
+          "eps": 0.3,
+          "unit": null,
+          "reportedAt": "2024-02-20",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        }
+      ],
+      "error": null,
+      "symbol": "O"
+    },
+    "WEN.US": {
+      "checkedAt": "2026-12-17",
+      "periods": [
+        {
+          "periodStart": null,
+          "periodEnd": "2026-09-30",
+          "eps": 0.13,
+          "unit": null,
+          "reportedAt": "2026-11-05",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2026-06-30",
+          "eps": 0.18,
+          "unit": null,
+          "reportedAt": "2026-08-07",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2026-03-31",
+          "eps": 0.12,
+          "unit": null,
+          "reportedAt": "2026-05-08",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-12-31",
+          "eps": 0.16,
+          "unit": null,
+          "reportedAt": "2026-02-13",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-09-30",
+          "eps": 0.24,
+          "unit": null,
+          "reportedAt": "2025-11-07",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-06-30",
+          "eps": 0.29,
+          "unit": null,
+          "reportedAt": "2025-08-08",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-03-31",
+          "eps": 0.2,
+          "unit": null,
+          "reportedAt": "2025-05-02",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-12-31",
+          "eps": 0.25,
+          "unit": null,
+          "reportedAt": "2025-02-13",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-09-30",
+          "eps": 0.25,
+          "unit": null,
+          "reportedAt": "2024-10-31",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-06-30",
+          "eps": 0.27,
+          "unit": null,
+          "reportedAt": "2024-08-01",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-03-31",
+          "eps": 0.23,
+          "unit": null,
+          "reportedAt": "2024-05-02",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2023-12-31",
+          "eps": 0.21,
+          "unit": null,
+          "reportedAt": "2024-02-15",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        }
+      ],
+      "error": null,
+      "symbol": "WEN"
+    },
+    "KO.US": {
+      "checkedAt": "2026-12-17",
+      "periods": [
+        {
+          "periodStart": null,
+          "periodEnd": "2026-09-30",
+          "eps": 0.91,
+          "unit": null,
+          "reportedAt": "2026-10-27",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2026-06-30",
+          "eps": 0.97,
+          "unit": null,
+          "reportedAt": "2026-07-28",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2026-03-31",
+          "eps": 0.86,
+          "unit": null,
+          "reportedAt": "2026-04-28",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-12-31",
+          "eps": 0.58,
+          "unit": null,
+          "reportedAt": "2026-02-10",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-09-30",
+          "eps": 0.82,
+          "unit": null,
+          "reportedAt": "2025-10-21",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-06-30",
+          "eps": 0.87,
+          "unit": null,
+          "reportedAt": "2025-07-22",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-03-31",
+          "eps": 0.73,
+          "unit": null,
+          "reportedAt": "2025-04-29",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-12-31",
+          "eps": 0.55,
+          "unit": null,
+          "reportedAt": "2025-02-11",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-09-30",
+          "eps": 0.77,
+          "unit": null,
+          "reportedAt": "2024-10-23",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-06-30",
+          "eps": 0.84,
+          "unit": null,
+          "reportedAt": "2024-07-23",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-03-31",
+          "eps": 0.72,
+          "unit": null,
+          "reportedAt": "2024-04-30",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2023-12-31",
+          "eps": 0.49,
+          "unit": null,
+          "reportedAt": "2024-02-13",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        }
+      ],
+      "error": null,
+      "symbol": "KO"
+    },
+    "UNH.US": {
+      "checkedAt": "2026-12-17",
+      "periods": [
+        {
+          "periodStart": null,
+          "periodEnd": "2026-09-30",
+          "eps": 4.69,
+          "unit": null,
+          "reportedAt": "2026-10-13",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2026-06-30",
+          "eps": 6.38,
+          "unit": null,
+          "reportedAt": "2026-07-16",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2026-03-31",
+          "eps": 7.23,
+          "unit": null,
+          "reportedAt": "2026-04-21",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-12-31",
+          "eps": 2.11,
+          "unit": null,
+          "reportedAt": "2026-01-27",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-09-30",
+          "eps": 2.92,
+          "unit": null,
+          "reportedAt": "2025-10-28",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-06-30",
+          "eps": 4.08,
+          "unit": null,
+          "reportedAt": "2025-07-29",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-03-31",
+          "eps": 7.2,
+          "unit": null,
+          "reportedAt": "2025-04-17",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-12-31",
+          "eps": 6.81,
+          "unit": null,
+          "reportedAt": "2025-01-16",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-09-30",
+          "eps": 7.15,
+          "unit": null,
+          "reportedAt": "2024-10-15",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-06-30",
+          "eps": 6.8,
+          "unit": null,
+          "reportedAt": "2024-07-16",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-03-31",
+          "eps": 6.91,
+          "unit": null,
+          "reportedAt": "2024-04-16",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2023-12-31",
+          "eps": 6.16,
+          "unit": null,
+          "reportedAt": "2024-01-12",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        }
+      ],
+      "error": null,
+      "symbol": "UNH"
+    },
+    "MCD.US": {
+      "checkedAt": "2026-12-17",
+      "periods": [
+        {
+          "periodStart": null,
+          "periodEnd": "2026-09-30",
+          "eps": 3.57,
+          "unit": null,
+          "reportedAt": "2026-11-04",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2026-06-30",
+          "eps": 3.38,
+          "unit": null,
+          "reportedAt": "2026-08-04",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2026-03-31",
+          "eps": 2.83,
+          "unit": null,
+          "reportedAt": "2026-05-07",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-12-31",
+          "eps": 3.12,
+          "unit": null,
+          "reportedAt": "2026-02-11",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-09-30",
+          "eps": 3.22,
+          "unit": null,
+          "reportedAt": "2025-11-05",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-06-30",
+          "eps": 3.19,
+          "unit": null,
+          "reportedAt": "2025-08-06",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2025-03-31",
+          "eps": 2.67,
+          "unit": null,
+          "reportedAt": "2025-05-01",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-12-31",
+          "eps": 2.83,
+          "unit": null,
+          "reportedAt": "2025-02-10",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-09-30",
+          "eps": 3.23,
+          "unit": null,
+          "reportedAt": "2024-10-29",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-06-30",
+          "eps": 2.97,
+          "unit": null,
+          "reportedAt": "2024-07-29",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2024-03-31",
+          "eps": 2.7,
+          "unit": null,
+          "reportedAt": "2024-04-30",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
+        {
+          "periodStart": null,
+          "periodEnd": "2023-12-31",
+          "eps": 2.95,
+          "unit": null,
+          "reportedAt": "2024-02-05",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        }
+      ],
+      "error": null,
+      "symbol": "MCD"
+    },
     "MMM.US": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-18",
       "periods": [
         {
           "periodStart": null,
@@ -6938,7 +7628,7 @@
       "symbol": "MMM"
     },
     "CVX.US": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-18",
       "periods": [
         {
           "periodStart": null,
@@ -7168,7 +7858,7 @@
       "symbol": "AGNC"
     },
     "JNJ.US": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-18",
       "periods": [
         {
           "periodStart": null,
@@ -8203,8 +8893,17 @@
       "symbol": "HTGC"
     },
     "ACN.US": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-18",
       "periods": [
+        {
+          "periodStart": null,
+          "periodEnd": "2026-11-30",
+          "eps": 4.06,
+          "unit": null,
+          "reportedAt": "2026-12-17",
+          "form": "Earnings",
+          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
+        },
         {
           "periodStart": null,
           "periodEnd": "2026-08-31",
@@ -8303,252 +9002,13 @@
           "reportedAt": "2024-03-21",
           "form": "Earnings",
           "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2023-11-30",
-          "eps": 3.27,
-          "unit": null,
-          "reportedAt": "2023-12-19",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
         }
       ],
       "error": null,
       "symbol": "ACN"
     },
-    "MAIN.US": {
-      "checkedAt": "2026-12-16",
-      "periods": [
-        {
-          "periodStart": null,
-          "periodEnd": "2026-09-30",
-          "eps": 0.89,
-          "unit": null,
-          "reportedAt": "2026-11-05",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2026-06-30",
-          "eps": 0.97,
-          "unit": null,
-          "reportedAt": "2026-08-06",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2026-03-31",
-          "eps": 0.93,
-          "unit": null,
-          "reportedAt": "2026-05-07",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-12-31",
-          "eps": 1.09,
-          "unit": null,
-          "reportedAt": "2026-02-26",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-09-30",
-          "eps": 0.97,
-          "unit": null,
-          "reportedAt": "2025-11-06",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-06-30",
-          "eps": 0.99,
-          "unit": null,
-          "reportedAt": "2025-08-07",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-03-31",
-          "eps": 1.01,
-          "unit": null,
-          "reportedAt": "2025-05-08",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-12-31",
-          "eps": 1.02,
-          "unit": null,
-          "reportedAt": "2025-02-27",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-09-30",
-          "eps": 1.0,
-          "unit": null,
-          "reportedAt": "2024-11-08",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-06-30",
-          "eps": 1.01,
-          "unit": null,
-          "reportedAt": "2024-08-08",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-03-31",
-          "eps": 1.05,
-          "unit": null,
-          "reportedAt": "2024-05-09",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2023-12-31",
-          "eps": 1.07,
-          "unit": null,
-          "reportedAt": "2024-02-22",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        }
-      ],
-      "error": null,
-      "symbol": "MAIN"
-    },
-    "O.US": {
-      "checkedAt": "2026-12-16",
-      "periods": [
-        {
-          "periodStart": null,
-          "periodEnd": "2026-09-30",
-          "eps": 1.12,
-          "unit": null,
-          "reportedAt": "2026-11-02",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2026-06-30",
-          "eps": 1.09,
-          "unit": null,
-          "reportedAt": "2026-08-05",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2026-03-31",
-          "eps": 0.34,
-          "unit": null,
-          "reportedAt": "2026-05-06",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-12-31",
-          "eps": 0.3309,
-          "unit": null,
-          "reportedAt": "2026-02-24",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-09-30",
-          "eps": 0.36,
-          "unit": null,
-          "reportedAt": "2025-11-03",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-06-30",
-          "eps": 0.22,
-          "unit": null,
-          "reportedAt": "2025-08-04",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-03-31",
-          "eps": 0.28,
-          "unit": null,
-          "reportedAt": "2025-05-05",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-12-31",
-          "eps": 0.2174,
-          "unit": null,
-          "reportedAt": "2025-02-24",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-09-30",
-          "eps": 0.31,
-          "unit": null,
-          "reportedAt": "2024-11-04",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-06-30",
-          "eps": 0.3,
-          "unit": null,
-          "reportedAt": "2024-08-05",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-03-31",
-          "eps": 0.26,
-          "unit": null,
-          "reportedAt": "2024-05-06",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2023-12-31",
-          "eps": 0.3,
-          "unit": null,
-          "reportedAt": "2024-02-20",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        }
-      ],
-      "error": null,
-      "symbol": "O"
-    },
     "CVS.US": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-18",
       "periods": [
         {
           "periodStart": null,
@@ -9008,7 +9468,7 @@
       "symbol": "EIX"
     },
     "CMCSA.US": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-18",
       "periods": [
         {
           "periodStart": null,
@@ -9123,7 +9583,7 @@
       "symbol": "CMCSA"
     },
     "ARE.US": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-18",
       "periods": [
         {
           "periodStart": null,
@@ -9583,7 +10043,7 @@
       "symbol": "WPC"
     },
     "MDLZ.US": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-18",
       "periods": [
         {
           "periodStart": null,
@@ -9928,7 +10388,7 @@
       "symbol": "VICI"
     },
     "MRK.US": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-18",
       "periods": [
         {
           "periodStart": null,
@@ -10273,7 +10733,7 @@
       "symbol": "HRB"
     },
     "KVUE.US": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-18",
       "periods": [],
       "error": "Sin serie trimestral utilizable en Alpha Vantage",
       "symbol": "KVUE"
@@ -10392,121 +10852,6 @@
       ],
       "error": null,
       "symbol": "NKE"
-    },
-    "KO.US": {
-      "checkedAt": "2026-12-17",
-      "periods": [
-        {
-          "periodStart": null,
-          "periodEnd": "2026-09-30",
-          "eps": 0.91,
-          "unit": null,
-          "reportedAt": "2026-10-27",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2026-06-30",
-          "eps": 0.97,
-          "unit": null,
-          "reportedAt": "2026-07-28",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2026-03-31",
-          "eps": 0.86,
-          "unit": null,
-          "reportedAt": "2026-04-28",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-12-31",
-          "eps": 0.58,
-          "unit": null,
-          "reportedAt": "2026-02-10",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-09-30",
-          "eps": 0.82,
-          "unit": null,
-          "reportedAt": "2025-10-21",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-06-30",
-          "eps": 0.87,
-          "unit": null,
-          "reportedAt": "2025-07-22",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-03-31",
-          "eps": 0.73,
-          "unit": null,
-          "reportedAt": "2025-04-29",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-12-31",
-          "eps": 0.55,
-          "unit": null,
-          "reportedAt": "2025-02-11",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-09-30",
-          "eps": 0.77,
-          "unit": null,
-          "reportedAt": "2024-10-23",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-06-30",
-          "eps": 0.84,
-          "unit": null,
-          "reportedAt": "2024-07-23",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-03-31",
-          "eps": 0.72,
-          "unit": null,
-          "reportedAt": "2024-04-30",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2023-12-31",
-          "eps": 0.49,
-          "unit": null,
-          "reportedAt": "2024-02-13",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        }
-      ],
-      "error": null,
-      "symbol": "KO"
     },
     "PEP.US": {
       "checkedAt": "2026-12-16",
@@ -10739,7 +11084,7 @@
       "symbol": "ARCC"
     },
     "SCI.US": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-18",
       "periods": [
         {
           "periodStart": null,
@@ -11198,121 +11543,6 @@
       "error": null,
       "symbol": "KHC"
     },
-    "UNH.US": {
-      "checkedAt": "2026-12-17",
-      "periods": [
-        {
-          "periodStart": null,
-          "periodEnd": "2026-09-30",
-          "eps": 4.69,
-          "unit": null,
-          "reportedAt": "2026-10-13",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2026-06-30",
-          "eps": 6.38,
-          "unit": null,
-          "reportedAt": "2026-07-16",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2026-03-31",
-          "eps": 7.23,
-          "unit": null,
-          "reportedAt": "2026-04-21",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-12-31",
-          "eps": 2.11,
-          "unit": null,
-          "reportedAt": "2026-01-27",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-09-30",
-          "eps": 2.92,
-          "unit": null,
-          "reportedAt": "2025-10-28",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-06-30",
-          "eps": 4.08,
-          "unit": null,
-          "reportedAt": "2025-07-29",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-03-31",
-          "eps": 7.2,
-          "unit": null,
-          "reportedAt": "2025-04-17",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-12-31",
-          "eps": 6.81,
-          "unit": null,
-          "reportedAt": "2025-01-16",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-09-30",
-          "eps": 7.15,
-          "unit": null,
-          "reportedAt": "2024-10-15",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-06-30",
-          "eps": 6.8,
-          "unit": null,
-          "reportedAt": "2024-07-16",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-03-31",
-          "eps": 6.91,
-          "unit": null,
-          "reportedAt": "2024-04-16",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2023-12-31",
-          "eps": 6.16,
-          "unit": null,
-          "reportedAt": "2024-01-12",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        }
-      ],
-      "error": null,
-      "symbol": "UNH"
-    },
     "TAP.US": {
       "checkedAt": "2026-12-16",
       "periods": [
@@ -11427,236 +11657,6 @@
       ],
       "error": null,
       "symbol": "TAP"
-    },
-    "MCD.US": {
-      "checkedAt": "2026-12-17",
-      "periods": [
-        {
-          "periodStart": null,
-          "periodEnd": "2026-09-30",
-          "eps": 3.57,
-          "unit": null,
-          "reportedAt": "2026-11-04",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2026-06-30",
-          "eps": 3.38,
-          "unit": null,
-          "reportedAt": "2026-08-04",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2026-03-31",
-          "eps": 2.83,
-          "unit": null,
-          "reportedAt": "2026-05-07",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-12-31",
-          "eps": 3.12,
-          "unit": null,
-          "reportedAt": "2026-02-11",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-09-30",
-          "eps": 3.22,
-          "unit": null,
-          "reportedAt": "2025-11-05",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-06-30",
-          "eps": 3.19,
-          "unit": null,
-          "reportedAt": "2025-08-06",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-03-31",
-          "eps": 2.67,
-          "unit": null,
-          "reportedAt": "2025-05-01",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-12-31",
-          "eps": 2.83,
-          "unit": null,
-          "reportedAt": "2025-02-10",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-09-30",
-          "eps": 3.23,
-          "unit": null,
-          "reportedAt": "2024-10-29",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-06-30",
-          "eps": 2.97,
-          "unit": null,
-          "reportedAt": "2024-07-29",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-03-31",
-          "eps": 2.7,
-          "unit": null,
-          "reportedAt": "2024-04-30",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2023-12-31",
-          "eps": 2.95,
-          "unit": null,
-          "reportedAt": "2024-02-05",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        }
-      ],
-      "error": null,
-      "symbol": "MCD"
-    },
-    "WEN.US": {
-      "checkedAt": "2026-12-17",
-      "periods": [
-        {
-          "periodStart": null,
-          "periodEnd": "2026-09-30",
-          "eps": 0.13,
-          "unit": null,
-          "reportedAt": "2026-11-05",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2026-06-30",
-          "eps": 0.18,
-          "unit": null,
-          "reportedAt": "2026-08-07",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2026-03-31",
-          "eps": 0.12,
-          "unit": null,
-          "reportedAt": "2026-05-08",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-12-31",
-          "eps": 0.16,
-          "unit": null,
-          "reportedAt": "2026-02-13",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-09-30",
-          "eps": 0.24,
-          "unit": null,
-          "reportedAt": "2025-11-07",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-06-30",
-          "eps": 0.29,
-          "unit": null,
-          "reportedAt": "2025-08-08",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2025-03-31",
-          "eps": 0.2,
-          "unit": null,
-          "reportedAt": "2025-05-02",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-12-31",
-          "eps": 0.25,
-          "unit": null,
-          "reportedAt": "2025-02-13",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-09-30",
-          "eps": 0.25,
-          "unit": null,
-          "reportedAt": "2024-10-31",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-06-30",
-          "eps": 0.27,
-          "unit": null,
-          "reportedAt": "2024-08-01",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2024-03-31",
-          "eps": 0.23,
-          "unit": null,
-          "reportedAt": "2024-05-02",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        },
-        {
-          "periodStart": null,
-          "periodEnd": "2023-12-31",
-          "eps": 0.21,
-          "unit": null,
-          "reportedAt": "2024-02-15",
-          "form": "Earnings",
-          "sourceURL": "https://www.alphavantage.co/documentation/#earnings"
-        }
-      ],
-      "error": null,
-      "symbol": "WEN"
     },
     "VALE.US": {
       "checkedAt": "2026-12-16",
@@ -11774,7 +11774,7 @@
       "symbol": "VALE"
     },
     "MSFT.US": {
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-18",
       "periods": [
         {
           "periodStart": null,
