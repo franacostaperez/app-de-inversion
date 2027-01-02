@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-26T09:13:32.148144Z",
+  "generatedAt": "2027-01-02T09:29:14.170443Z",
   "profilesAudited": 1247,
   "scoresAudited": 1148,
-  "issuesRemaining": 8,
+  "issuesRemaining": 9,
   "issuesBySeverity": {
-    "warning": 8
+    "warning": 9
   },
   "issuesByCode": {
-    "YIELD_DIFFERS_FROM_DIVIDEND_OVER_PRICE": 8
+    "YIELD_DIFFERS_FROM_DIVIDEND_OVER_PRICE": 9
   },
   "adjustmentsAppliedByPipeline": {
     "NON_EQUITY_OR_UNQUOTED_INSTRUMENT": 63,
     "MARKET_PE_PROVIDER_CONFLICT": 51,
     "MARKET_YIELD_CONFLICT_RESOLVED_BY_DIVIDEND_RATE": 36,
-    "MARKET_YIELD_DIFFERS_FROM_DIVIDEND_OVER_PRICE": 8,
-    "MARKET_YIELD_PROVIDER_CONFLICT": 6
+    "MARKET_YIELD_DIFFERS_FROM_DIVIDEND_OVER_PRICE": 9,
+    "MARKET_YIELD_PROVIDER_CONFLICT": 5
   },
   "issues": [
     {
@@ -24,9 +24,9 @@
       "code": "YIELD_DIFFERS_FROM_DIVIDEND_OVER_PRICE",
       "severity": "warning",
       "details": {
-        "reportedPercent": 3.206,
-        "calculatedPercent": 1.393,
-        "price": 43.07,
+        "reportedPercent": 3.321,
+        "calculatedPercent": 1.443,
+        "price": 41.59,
         "dividendPerShare": 0.6
       }
     },
@@ -37,9 +37,9 @@
       "code": "YIELD_DIFFERS_FROM_DIVIDEND_OVER_PRICE",
       "severity": "warning",
       "details": {
-        "reportedPercent": 3.206,
-        "calculatedPercent": 1.393,
-        "price": 43.07,
+        "reportedPercent": 3.321,
+        "calculatedPercent": 1.443,
+        "price": 41.59,
         "dividendPerShare": 0.6
       }
     },
@@ -51,8 +51,8 @@
       "severity": "warning",
       "details": {
         "reportedPercent": 0.734,
-        "calculatedPercent": 116.35,
-        "price": 0.8251,
+        "calculatedPercent": 122.013,
+        "price": 0.7868,
         "dividendPerShare": 0.96
       }
     },
@@ -63,10 +63,23 @@
       "code": "YIELD_DIFFERS_FROM_DIVIDEND_OVER_PRICE",
       "severity": "warning",
       "details": {
-        "reportedPercent": 2.046,
-        "calculatedPercent": 5.83,
-        "price": 293.3,
+        "reportedPercent": 2.029,
+        "calculatedPercent": 5.783,
+        "price": 295.7,
         "dividendPerShare": 17.1
+      }
+    },
+    {
+      "company": "Global X Fds",
+      "cusip": "37950E259",
+      "ticker": "ARGT",
+      "code": "YIELD_DIFFERS_FROM_DIVIDEND_OVER_PRICE",
+      "severity": "warning",
+      "details": {
+        "reportedPercent": 0.461,
+        "calculatedPercent": 1.442,
+        "price": 71.42,
+        "dividendPerShare": 1.03
       }
     },
     {
@@ -76,9 +89,9 @@
       "code": "YIELD_DIFFERS_FROM_DIVIDEND_OVER_PRICE",
       "severity": "warning",
       "details": {
-        "reportedPercent": 5.457,
-        "calculatedPercent": 8.185,
-        "price": 16.86,
+        "reportedPercent": 5.613,
+        "calculatedPercent": 8.42,
+        "price": 16.39,
         "dividendPerShare": 1.38
       }
     },
@@ -89,9 +102,9 @@
       "code": "YIELD_DIFFERS_FROM_DIVIDEND_OVER_PRICE",
       "severity": "warning",
       "details": {
-        "reportedPercent": 3.497,
+        "reportedPercent": 3.686,
         "calculatedPercent": 0.0,
-        "price": 29.45,
+        "price": 27.94,
         "dividendPerShare": 0.0
       }
     },
@@ -102,9 +115,9 @@
       "code": "YIELD_DIFFERS_FROM_DIVIDEND_OVER_PRICE",
       "severity": "warning",
       "details": {
-        "reportedPercent": 20.0,
-        "calculatedPercent": 40.0,
-        "price": 1.0,
+        "reportedPercent": 0.215,
+        "calculatedPercent": 42.918,
+        "price": 0.932,
         "dividendPerShare": 0.4
       }
     },
@@ -115,9 +128,9 @@
       "code": "YIELD_DIFFERS_FROM_DIVIDEND_OVER_PRICE",
       "severity": "warning",
       "details": {
-        "reportedPercent": 1.459,
-        "calculatedPercent": 145.864,
-        "price": 13.78,
+        "reportedPercent": 1.65,
+        "calculatedPercent": 165.025,
+        "price": 12.18,
         "dividendPerShare": 20.1
       }
     }
